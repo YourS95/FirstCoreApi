@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Core_Practice\\Project\\YourAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|d:\\core_practice\\project\\yourapi\\api_domain\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|solutionrelative:api_domain\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|d:\\core_practice\\project\\yourapi\\api_presentation\\controllers\\yourapiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|solutionrelative:api_presentation\\controllers\\yourapiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B4A15-7696-4D75-9A5E-34B0C748560C}|API_Infrastructure\\API_Infrastructure.csproj|d:\\core_practice\\project\\yourapi\\api_infrastructure\\implementation\\userservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E0B4A15-7696-4D75-9A5E-34B0C748560C}|API_Infrastructure\\API_Infrastructure.csproj|solutionrelative:api_infrastructure\\implementation\\userservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|d:\\core_practice\\project\\yourapi\\api_domain\\interfaces\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|solutionrelative:api_domain\\interfaces\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|d:\\core_practice\\project\\yourapi\\api_domain\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|solutionrelative:api_domain\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|d:\\core_practice\\project\\yourapi\\api_application\\dtos\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|solutionrelative:api_application\\dtos\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|d:\\core_practice\\project\\yourapi\\api_domain\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2787CA47-9EE5-4ECD-B612-1B1223972D8A}|API_Domain\\API_Domain.csproj|solutionrelative:api_domain\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|d:\\core_practice\\project\\yourapi\\api_application\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|solutionrelative:api_application\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|d:\\core_practice\\project\\yourapi\\api_application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|solutionrelative:api_application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|d:\\core_practice\\project\\yourapi\\api_application\\interface\\iuserservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|solutionrelative:api_application\\interface\\iuserservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|d:\\core_practice\\project\\yourapi\\api_presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|solutionrelative:api_presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B4A15-7696-4D75-9A5E-34B0C748560C}|API_Infrastructure\\API_Infrastructure.csproj|d:\\core_practice\\project\\yourapi\\api_infrastructure\\context\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E0B4A15-7696-4D75-9A5E-34B0C748560C}|API_Infrastructure\\API_Infrastructure.csproj|solutionrelative:api_infrastructure\\context\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|d:\\core_practice\\project\\yourapi\\api_presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|solutionrelative:api_presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|d:\\core_practice\\project\\yourapi\\api_presentation\\extension\\configureextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|solutionrelative:api_presentation\\extension\\configureextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E0B4A15-7696-4D75-9A5E-34B0C748560C}|API_Infrastructure\\API_Infrastructure.csproj|d:\\core_practice\\project\\yourapi\\api_infrastructure\\context\\all_proc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E0B4A15-7696-4D75-9A5E-34B0C748560C}|API_Infrastructure\\API_Infrastructure.csproj|solutionrelative:api_infrastructure\\context\\all_proc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|d:\\core_practice\\project\\yourapi\\api_application\\dtos\\connectiondetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|solutionrelative:api_application\\dtos\\connectiondetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|d:\\core_practice\\project\\yourapi\\api_application\\dtos\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ADF439A-46B4-4E2F-9851-EE493B6B82A1}|API_Application\\API_Application.csproj|solutionrelative:api_application\\dtos\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|d:\\core_practice\\project\\yourapi\\api_presentation\\api_presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|solutionrelative:api_presentation\\api_presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|d:\\core_practice\\project\\yourapi\\api_presentation\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C61BDAA4-1F87-4023-8645-E6EB9DF625DE}|API_Presentation\\API_Presentation.csproj|solutionrelative:api_presentation\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Services\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "API_Domain\\Services\\JwtTokenGenerator.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Services\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "API_Domain\\Services\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAjwC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:15:25.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\UserResponse.cs",
+              "RelativeDocumentMoniker": "API_Application\\DTOs\\UserResponse.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\UserResponse.cs",
+              "RelativeToolTip": "API_Application\\DTOs\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:25:58.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "API_Application\\DTOs\\ApiResponse.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "API_Application\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T07:07:44.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "API_Domain\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "API_Domain\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T03:33:26.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IJwtTokenGenerator.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Interfaces\\IJwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "API_Domain\\Interfaces\\IJwtTokenGenerator.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Interfaces\\IJwtTokenGenerator.cs",
+              "RelativeToolTip": "API_Domain\\Interfaces\\IJwtTokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T10:56:10.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserServiceRepository.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Infrastructure\\Implementation\\UserServiceRepository.cs",
+              "RelativeDocumentMoniker": "API_Infrastructure\\Implementation\\UserServiceRepository.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Infrastructure\\Implementation\\UserServiceRepository.cs",
+              "RelativeToolTip": "API_Infrastructure\\Implementation\\UserServiceRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIAxwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:29:07.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "YourapisController.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Controllers\\YourapisController.cs",
+              "RelativeDocumentMoniker": "API_Presentation\\Controllers\\YourapisController.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Controllers\\YourapisController.cs",
+              "RelativeToolTip": "API_Presentation\\Controllers\\YourapisController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwEAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T19:35:43.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "API_Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "API_Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T20:24:42.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "API_Domain\\Services\\UserService.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Domain\\Services\\UserService.cs",
+              "RelativeToolTip": "API_Domain\\Services\\UserService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADgvxgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:14:48.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserServiceRepository.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\Interface\\IUserServiceRepository.cs",
+              "RelativeDocumentMoniker": "API_Application\\Interface\\IUserServiceRepository.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\Interface\\IUserServiceRepository.cs",
+              "RelativeToolTip": "API_Application\\Interface\\IUserServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:24:48.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "API_Presentation\\Program.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Program.cs",
+              "RelativeToolTip": "API_Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T07:25:13.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "API_Presentation\\appsettings.json",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\appsettings.json",
+              "RelativeToolTip": "API_Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-21T18:49:42.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Infrastructure\\Context\\DapperContext.cs",
+              "RelativeDocumentMoniker": "API_Infrastructure\\Context\\DapperContext.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Infrastructure\\Context\\DapperContext.cs",
+              "RelativeToolTip": "API_Infrastructure\\Context\\DapperContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:04:47.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConfigureExtension.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Extension\\ConfigureExtension.cs",
+              "RelativeDocumentMoniker": "API_Presentation\\Extension\\ConfigureExtension.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Extension\\ConfigureExtension.cs",
+              "RelativeToolTip": "API_Presentation\\Extension\\ConfigureExtension.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T03:16:19.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "All_Proc.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Infrastructure\\Context\\All_Proc.cs",
+              "RelativeDocumentMoniker": "API_Infrastructure\\Context\\All_Proc.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Infrastructure\\Context\\All_Proc.cs",
+              "RelativeToolTip": "API_Infrastructure\\Context\\All_Proc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:10:46.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConnectionDetails.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\ConnectionDetails.cs",
+              "RelativeDocumentMoniker": "API_Application\\DTOs\\ConnectionDetails.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\ConnectionDetails.cs",
+              "RelativeToolTip": "API_Application\\DTOs\\ConnectionDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:18:00.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "API_Application\\DTOs\\JwtSettings.cs",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Application\\DTOs\\JwtSettings.cs",
+              "RelativeToolTip": "API_Application\\DTOs\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T16:53:35.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "API_Presentation.csproj",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\API_Presentation.csproj",
+              "RelativeDocumentMoniker": "API_Presentation\\API_Presentation.csproj",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\API_Presentation.csproj",
+              "RelativeToolTip": "API_Presentation\\API_Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-21T19:26:06.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Dockerfile",
+              "RelativeDocumentMoniker": "API_Presentation\\Dockerfile",
+              "ToolTip": "D:\\Core_Practice\\Project\\YourAPI\\API_Presentation\\Dockerfile",
+              "RelativeToolTip": "API_Presentation\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-21T19:26:34.528Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

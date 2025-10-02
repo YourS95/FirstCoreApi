@@ -1,0 +1,15 @@
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\bin\Debug\net8.0\API_Infrastructure.deps.json
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\bin\Debug\net8.0\API_Infrastructure.dll
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\bin\Debug\net8.0\API_Infrastructure.pdb
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\bin\Debug\net8.0\API_Application.dll
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\bin\Debug\net8.0\API_Application.pdb
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.csproj.AssemblyReference.cache
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.AssemblyInfoInputs.cache
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.AssemblyInfo.cs
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.csproj.CoreCompileInputs.cache
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infr.9ED9C73F.Up2Date
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.dll
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\refint\API_Infrastructure.dll
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\API_Infrastructure.pdb
+D:\Core_Practice\Project\YourAPI\API_Infrastructure\obj\Debug\net8.0\ref\API_Infrastructure.dll

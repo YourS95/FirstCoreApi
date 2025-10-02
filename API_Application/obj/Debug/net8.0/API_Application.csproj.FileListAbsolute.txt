@@ -1,0 +1,12 @@
+D:\Core_Practice\Project\YourAPI\API_Application\bin\Debug\net8.0\API_Application.deps.json
+D:\Core_Practice\Project\YourAPI\API_Application\bin\Debug\net8.0\API_Application.dll
+D:\Core_Practice\Project\YourAPI\API_Application\bin\Debug\net8.0\API_Application.pdb
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.csproj.AssemblyReference.cache
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.AssemblyInfoInputs.cache
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.AssemblyInfo.cs
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.csproj.CoreCompileInputs.cache
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.dll
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\refint\API_Application.dll
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\API_Application.pdb
+D:\Core_Practice\Project\YourAPI\API_Application\obj\Debug\net8.0\ref\API_Application.dll

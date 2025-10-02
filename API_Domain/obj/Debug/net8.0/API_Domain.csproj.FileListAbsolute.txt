@@ -1,0 +1,15 @@
+D:\Core_Practice\Project\YourAPI\API_Domain\bin\Debug\net8.0\API_Domain.deps.json
+D:\Core_Practice\Project\YourAPI\API_Domain\bin\Debug\net8.0\API_Domain.dll
+D:\Core_Practice\Project\YourAPI\API_Domain\bin\Debug\net8.0\API_Domain.pdb
+D:\Core_Practice\Project\YourAPI\API_Domain\bin\Debug\net8.0\API_Application.dll
+D:\Core_Practice\Project\YourAPI\API_Domain\bin\Debug\net8.0\API_Application.pdb
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.csproj.AssemblyReference.cache
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.AssemblyInfoInputs.cache
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.AssemblyInfo.cs
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.csproj.CoreCompileInputs.cache
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.csproj.Up2Date
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.dll
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\refint\API_Domain.dll
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\API_Domain.pdb
+D:\Core_Practice\Project\YourAPI\API_Domain\obj\Debug\net8.0\ref\API_Domain.dll

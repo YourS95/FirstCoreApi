@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "API_Presentation.Controllers.YourapisController",
+    "Method": "GetLoginAsync",
+    "RelativePath": "api/Yourapis/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "_userRequest",
+        "Type": "API_Application.DTOs.UserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "API_Application.DTOs.ApiResponse\u00601[[API_Application.DTOs.userApiResponse, API_Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
